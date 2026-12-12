@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Eric's Informatics Portfolio - My Work</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h1>Eric's Informatics Work</h1>
+    <p><a href="index.html">&larr; Back to About Me</a></p>
+
+    <div class="my-work">
+      <!-- PROJECT 1: GENERATIVE ART -->
+      <div class="work-card">
+        <h2>Generative Art: [Title of Your Art Piece]</h2>
+        <iframe src="[PASTE YOUR GENERATIVE ART EMBED URL HERE]" title="Generative Art Project"></iframe>
+        <p><a href="[PASTE YOUR GENERATIVE ART LINK HERE]" target="_blank">Open Generative Art in a new tab</a></p>
+        <p>[Write 2-3 sentences: Sentence 1 explains what visitors are looking at. Sentences 2-3 explain one coding concept you tried, learned, or found interesting.]</p>
+      </div>
+
+      <!-- PROJECT 2: STRUDEL SONG -->
+      <div class="work-card">
+        <h2>Strudel Song: [Title of Your Song]</h2>
+        <iframe src="[PASTE YOUR STRUDEL EMBED URL HERE]" title="Strudel Song Project"></iframe>
+        <p><a href="[PASTE YOUR STRUDEL LINK HERE]" target="_blank">Listen to my Strudel song in a new tab</a></p>
+        <p>[Write 2-3 sentences: Describe the beats, instruments, or rhythm visitors hear and one thing you learned or experimented with in Strudel.]</p>
+      </div>
+
+      <!-- PROJECT 3: R DATA VISUALIZATIONS -->
+      <div class="work-card">
+        <h2>R Data Visualizations</h2>
+
+        <h3>1. Episode Ratings</h3>
+        <img src="01_episode_ratings.png" alt="[Describe what this chart shows, including axes and main pattern, for a screen reader]">
+        <p>[Write 2-3 sentences explaining what this visualization shows and one R technique or finding you learned.]</p>
+
+        <h3>2. Ratings Over Time</h3>
+        <img src="02_ratings_over_time.png" alt="[Describe what this chart shows, including axes and trend over time, for a screen reader]">
+        <p>[Write 2-3 sentences explaining what this visualization shows and one R technique or finding you learned.]</p>
+
+        <h3>3. Summary Words</h3>
+        <img src="03_summary_words.png" alt="[Describe what this chart shows, including the top words and counts, for a screen reader]">
+        <p>[Write 2-3 sentences explaining what this visualization shows and one R technique or finding you learned.]</p>
+      </div>
+
+      <!-- CLOSING REFLECTION -->
+      <div class="work-card">
+        <h2>Reflection</h2>
+        <p>[Write 4-6 sentences connecting your projects (for example, how rules and code create structure in art, music, and data), a specific skill you developed this semester, or something you want to explore further in informatics.]</p>
+      </div>
+    </div>
+  </body>
+</html>
